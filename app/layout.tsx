@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { SITE_URL } from "@/lib/seo";
 import MotionProvider from "@/components/MotionProvider";
 import NavigationProgress from "@/components/NavigationProgress";
 import WhatsAppSticky from "@/components/WhatsAppSticky";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Saudi Visa Service - Travel Made Easy",
   description:
     /* Hajj removed: original was "Umrah, Tourist, and Hajj visa applications" */

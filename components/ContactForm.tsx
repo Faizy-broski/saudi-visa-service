@@ -122,7 +122,7 @@ export default function ContactForm() {
   return (
     <section className="relative py-16 md:py-24 bg-white" id="application">
       <div className="pointer-events-none absolute right-[-8%] -top-70 z-[1] hidden md:block">
-        <img src="/images/airplane.svg" alt="" className="w-full" />
+        <img src="/images/airplane.webp" width={798} height={761} alt="" className="w-full" />
       </div>
       <div className="max-w-6xl mx-auto px-4 md:px-0 bg-transparent relative z-10">
         <FadeUp>
@@ -235,7 +235,7 @@ export default function ContactForm() {
                 >
                   <div className="pointer-events-none absolute inset-y-0 left-0 z-0 hidden md:block">
                     <img
-                      src="/images/contact-flags.svg"
+                      src="/images/contact-flags.webp" width={755} height={515}
                       alt=""
                       className="h-full w-full object-cover object-right"
                     />

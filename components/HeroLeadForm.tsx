@@ -72,7 +72,7 @@ export default function HeroLeadForm() {
               <polyline points="20 6 9 17 4 12" />
             </svg>
           </div>
-          <h3 className="text-lg font-bold text-white">Request Received!</h3>
+          <p className="text-lg font-bold text-white">Request Received!</p>
           <p className="text-sm text-white/80 max-w-xs">
             A visa consultant will reach out to you shortly.
           </p>
@@ -88,7 +88,7 @@ export default function HeroLeadForm() {
         </div>
       ) : (
         <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-3">
-          <h3 className="text-white font-semibold text-lg mb-1">Get a Free Consultation</h3>
+          <p className="text-white font-semibold text-lg mb-1">Get a Free Consultation</p>
           <p className="text-white/75 text-xs mb-1">
             Share your details and we&apos;ll contact you within hours.
           </p>

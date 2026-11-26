@@ -5,6 +5,8 @@ import AnnouncementBar from '@/components/AnnouncementBar';
 import Navbar from '@/components/Navbar';
 import FooterBanner from '@/components/FooterBanner';
 import PageHero from '@/components/PageHero';
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -77,7 +79,30 @@ const FALLBACK_SERVICES: VisaService[] = [
   // },
 ];
 
-export default async function BookingPage() {
+// Per-service wording for /booking?service=... so each variant has its own title
+// and H1. All variants share the /booking canonical.
+const SERVICE_NAMES: Record<string, string> = { umrah: 'Umrah', tourist: 'Tourist' };
+
+type Props = { searchParams: Promise<{ service?: string | string[] }> };
+
+async function getServiceName(searchParams: Props['searchParams']) {
+  const { service } = await searchParams;
+  return typeof service === 'string' && Object.hasOwn(SERVICE_NAMES, service) ? SERVICE_NAMES[service] : null;
+}
+
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  const name = await getServiceName(searchParams);
+  return pageMetadata(
+    name ? `Apply for a Saudi ${name} Visa | Saudi Visa Service` : 'Apply for a Saudi Visa Online | Saudi Visa Service',
+    name
+      ? `Start your Saudi ${name} visa application online: enter your details, upload documents and pay securely.`
+      : 'Choose your visa type, enter your details, upload documents and pay securely to apply for a Saudi visa online.',
+    '/booking',
+  );
+}
+
+export default async function BookingPage({ searchParams }: Props) {
+  const serviceName = await getServiceName(searchParams);
   let services: VisaService[] = FALLBACK_SERVICES;
 
   try {
@@ -103,7 +128,7 @@ export default async function BookingPage() {
       <Navbar />
       <PageHero
         tag="Apply Booking"
-        title="Apply for Your Saudi Visa"
+        title={serviceName ? `Apply for Your Saudi ${serviceName} Visa` : 'Apply for Your Saudi Visa'}
         subtitle="Complete the form below to begin your visa application. Fast, secure, and fully online."
         icon={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="w-4 h-4"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>}
         breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Apply Booking' }]}

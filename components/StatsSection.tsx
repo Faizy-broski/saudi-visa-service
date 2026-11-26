@@ -49,9 +49,9 @@ export default function StatsSection() {
 
                       {/* Text */}
                       <div>
-                        <h3 className="text-md font-semibold leading-none text-[#163B63]">
+                        <p className="text-md font-semibold leading-none text-[#163B63]">
                           {stat.value}
-                        </h3>
+                        </p>
 
                         <p className="mt-2 text-xs leading-none text-[#66788A]">
                           {stat.label}

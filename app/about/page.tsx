@@ -3,6 +3,13 @@ import Navbar from '@/components/Navbar';
 import FooterBanner from '@/components/FooterBanner';
 import PageHero from '@/components/PageHero';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
+
+export const metadata = pageMetadata(
+  'About Us | Saudi Visa Service',
+  'Meet the team behind Saudi Visa Service: our mission, values and the Umrah and Tourist visa support we give UK and international travellers.',
+  '/about',
+);
 
 const STATS = [
   { value: '10,000+', label: 'Visas Processed' },
@@ -112,7 +119,7 @@ export default function AboutPage() {
 
       <PageHero
         tag="About Us"
-        image="/about.svg"
+        image="about.webp"
         title="Simplifying Saudi Arabia, One Visa at a Time"
         subtitle="Founded by visa professionals with deep roots in Saudi government relations, we've built the most trusted visa service platform for UK and international travellers heading to the Kingdom."
         icon={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="w-4 h-4"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>}

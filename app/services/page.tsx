@@ -4,8 +4,16 @@ import Navbar from '@/components/Navbar';
 import FooterBanner from '@/components/FooterBanner';
 import PageHero from '@/components/PageHero';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
+import { optimizeImage } from '@/lib/images';
 
 export const dynamic = 'force-dynamic';
+
+export const metadata = pageMetadata(
+  'Saudi Visa Services: Umrah & Tourist Visas | Saudi Visa Service',
+  'Compare our Saudi Umrah and Tourist visa services, including prices, processing times and document requirements, and apply online.',
+  '/services',
+);
 
 function ClockIcon() {
   return (
@@ -93,7 +101,7 @@ export default async function ServicesPage() {
       <AnnouncementBar />
       <Navbar />
       <PageHero
-      image="services.svg"
+      image="services.webp"
         tag="Our Services"
         title="Saudi Visa Services"
         subtitle="Professional visa assistance handled end-to-end by our expert consultants. Choose your visa type below to get started."
@@ -148,7 +156,7 @@ export default async function ServicesPage() {
                 >
                   {/* Image header */}
                   <div className="relative h-52 overflow-hidden">
-                    <img src={img} alt={svc.name} className="w-full h-full object-cover" />
+                    <img src={optimizeImage(img)} alt={svc.name} width={800} height={500} className="w-full h-full object-cover" />
                     <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(10,56,90,0.88) 0%, rgba(10,56,90,0.2) 60%, transparent 100%)' }} />
                     {svc.tagline && (
                       <div className="absolute top-4 left-4">

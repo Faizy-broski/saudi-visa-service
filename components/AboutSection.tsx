@@ -15,7 +15,7 @@ export default function AboutSection() {
           <SlideIn direction="left" className="relative z-20 flex justify-center md:justify-start">
             <img
               alt="Saudi Visa Illustration"
-              src="/images/saudi-visa-card2.svg"
+              src="/images/saudi-visa-card2.webp" width={546} height={435}
               className="w-full max-w-[440px] md:w-[90%]"
             />
           </SlideIn>

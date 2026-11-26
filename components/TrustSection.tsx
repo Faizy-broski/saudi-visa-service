@@ -74,12 +74,12 @@ export default function TrustSection() {
                   {c.num}
                 </div>
                 <div className="relative z-10">
-                  <h4
+                  <h3
                     className="font-bold text-sm mb-1.5"
                     style={{ color: "#0A385A" }}
                   >
                     {c.title}
-                  </h4>
+                  </h3>
                   <p className="text-xs text-gray-500 leading-relaxed">
                     {c.desc}
                   </p>
@@ -102,7 +102,7 @@ export default function TrustSection() {
         >
           <img
             alt="Airplane"
-            src="/images/airplane-front.svg"
+            src="/images/airplane-front.webp" width={1440} height={613}
             className="w-full"
             style={{ opacity: 1 }}
           />
@@ -122,9 +122,9 @@ export default function TrustSection() {
                 01
               </div>
               <div className="relative z-10">
-                <h4 className="font-semibold text-lg mb-1 text-[#0A385A]">
+                <h3 className="font-semibold text-lg mb-1 text-[#0A385A]">
                   Professional Guidance
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-500">
                   Senior advisors walk you through every requirement, in plain
                   language.
@@ -146,9 +146,9 @@ export default function TrustSection() {
                 04
               </div>
               <div className="relative z-10">
-                <h4 className="font-semibold text-lg mb-1 text-[#0A385A]">
+                <h3 className="font-semibold text-lg mb-1 text-[#0A385A]">
                   Dedicated Support
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-500">
                   One point of contact from the first message to the moment you
                   board.
@@ -170,9 +170,9 @@ export default function TrustSection() {
                 02
               </div>
               <div className="relative z-10">
-                <h4 className="font-semibold text-lg mb-1 text-[#0A385A]">
+                <h3 className="font-semibold text-lg mb-1 text-[#0A385A]">
                   Application Accuracy
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-500">
                   Every form, every document, reviewed before it ever leaves your
                   hands.
@@ -194,9 +194,9 @@ export default function TrustSection() {
                 03
               </div>
               <div className="relative z-10">
-                <h4 className="font-semibold text-lg mb-1 text-[#0A385A]">
+                <h3 className="font-semibold text-lg mb-1 text-[#0A385A]">
                   Fast Communication
-                </h4>
+                </h3>
                 <p className="text-xs text-gray-500">
                   Replies measured in hours, not days — across every time zone.
                 </p>

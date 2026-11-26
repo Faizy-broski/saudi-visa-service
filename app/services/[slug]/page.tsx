@@ -4,6 +4,9 @@ import Navbar from '@/components/Navbar';
 import FooterBanner from '@/components/FooterBanner';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
+import { optimizeImage } from '@/lib/images';
 
 export const dynamic = 'force-dynamic';
 
@@ -66,8 +69,7 @@ function StarIcon() {
   );
 }
 
-export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
+async function getService(slug: string) {
   let service = FALLBACK_SERVICES[slug] ?? null;
 
   try {
@@ -83,6 +85,25 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
     // use fallback
   }
 
+  return service;
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const service = await getService(slug);
+  if (!service) return {};
+
+  return pageMetadata(
+    `${service.name}: Requirements & Fees | Saudi Visa Service`,
+    `Apply for a Saudi ${service.name} online. See the £${service.price_usd} service fee, ${service.processing_time} processing time and required documents.`,
+    `/services/${slug}`,
+  );
+}
+
+export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const service = await getService(slug);
+
   if (!service) notFound();
 
   const img = service.image_url || FALLBACK_IMAGES[slug] || FALLBACK_IMAGES.umrah;
@@ -95,7 +116,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
 
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ minHeight: '480px' }}>
-        <img src={img} alt={service.name} className="absolute inset-0 w-full h-full object-cover" />
+        <img src={optimizeImage(img, 1200, 45)} alt={service.name} width={1200} height={800} className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(10,56,90,0.92) 0%, rgba(10,56,90,0.65) 60%, rgba(10,56,90,0.2) 100%)' }} />
         <div className="relative z-10 container mx-auto px-4 md:px-6 pt-28 pb-10 md:pt-44 md:pb-20 flex flex-col justify-end" style={{ minHeight: '480px' }}>
           {/* Breadcrumb */}
@@ -294,7 +315,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
                   style={{ border: '1px solid #eef2f7', textDecoration: 'none' }}
                 >
                   <div className="relative h-36 overflow-hidden">
-                    <img src={s.image_url} alt={s.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <img src={optimizeImage(s.image_url)} alt={s.name} width={600} height={400} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                     <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(10,56,90,0.85) 0%, transparent 60%)' }} />
                     <div className="absolute bottom-3 left-4 right-4 flex items-end justify-between">
                       <span className="font-bold text-sm text-white">{s.name}</span>

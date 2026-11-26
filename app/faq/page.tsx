@@ -213,7 +213,7 @@ export default function FaqPage() {
       <Navbar />
 
       <PageHero
-      image="faq.svg"
+      image="faq.webp"
         tag="FAQ"
         title="Frequently Asked Questions"
         subtitle="Everything you need to know about Saudi visas, our process, documents, and payments — answered clearly."
@@ -236,7 +236,7 @@ export default function FaqPage() {
                 style={{ background: '#f8fbff', borderColor: '#eef2f7', color: '#0A385A' }}
               >
                 {section.icon}
-                <span className="font-bold text-sm">{section.category}</span>
+                <h2 className="font-bold text-sm">{section.category}</h2>
               </div>
 
               {/* Items */}
@@ -267,7 +267,7 @@ export default function FaqPage() {
                 <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
               </svg>
             </div>
-            <h3 className="font-bold text-xl mb-3">Still have questions?</h3>
+            <h2 className="font-bold text-xl mb-3">Still have questions?</h2>
             <p className="text-sm mb-7" style={{ color: 'rgba(255,255,255,0.72)' }}>
               Our team responds to all enquiries within a few hours during business hours.
             </p>

@@ -57,6 +57,7 @@ export default function Navbar() {
           <img
             alt="Saudi Visa Service"
             src="/images/logo.png"
+            width={264} height={194}
             className="h-12 md:h-[70px] w-auto flex-shrink-0"
           />
         </Link>

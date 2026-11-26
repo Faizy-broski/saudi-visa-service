@@ -45,7 +45,7 @@ export default function Testimonials() {
       {/* Hajj background image removed */}
       <div className="pointer-events-none absolute inset-y-0 left-0 z-0 hidden md:block">
         <img
-          src="/images/testimonial-flag.svg"
+          src="/images/testimonial-flag.webp" width={757} height={1135}
           alt=""
           className="h-full w-full object-cover object-right"
         />

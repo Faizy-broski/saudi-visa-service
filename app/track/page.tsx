@@ -148,7 +148,7 @@ export default function TrackPage() {
       <Navbar />
 
       <PageHero
-      image="track.svg"
+      image="track.webp"
         tag="Booking Tracker"
         title="Track Your Application"
         subtitle="Enter your reference number to check the real-time status of your Saudi visa application."
@@ -273,7 +273,7 @@ export default function TrackPage() {
 
             {/* Booking details */}
             <div className="rounded-2xl bg-white p-6 space-y-4" style={{ border: '1px solid #eef2f7' }}>
-              <h3 className="font-bold text-sm uppercase tracking-widest" style={{ color: '#0A385A', opacity: 0.5 }}>Booking Details</h3>
+              <h2 className="font-bold text-sm uppercase tracking-widest" style={{ color: '#0A385A', opacity: 0.5 }}>Booking Details</h2>
               <div className="grid grid-cols-2 gap-4">
                 <Detail label="Applicant" value={displayName} />
                 <Detail label="Visa Type" value={booking.visa_type.charAt(0).toUpperCase() + booking.visa_type.slice(1)} />
@@ -322,7 +322,7 @@ export default function TrackPage() {
                 <line x1="16" y1="17" x2="8" y2="17" />
               </svg>
             </div>
-            <h3 className="font-bold text-lg mb-2" style={{ color: '#0A385A' }}>Enter Your Reference Number</h3>
+            <h2 className="font-bold text-lg mb-2" style={{ color: '#0A385A' }}>Enter Your Reference Number</h2>
             <p className="text-sm leading-relaxed" style={{ color: '#9ca3af' }}>
               Your reference number was emailed to you after completing your booking. It looks like{' '}
               <span className="font-mono font-semibold" style={{ color: '#3CA5D4' }}>SVS-2024-XXXXX</span>.

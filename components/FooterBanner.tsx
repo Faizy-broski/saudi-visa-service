@@ -10,7 +10,7 @@ export default function FooterBanner() {
       <section className={`relative overflow-hidden ${pathname === "/" ? "rounded-t-[40px] md:rounded-t-[80px]" : "rounded-0"}`}>
         {/* Background image */}
         <img
-          src="/images/riyadh-sunset.svg"
+          src="/images/riyadh-sunset.webp" width={1440} height={886}
           alt=""
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
@@ -52,6 +52,7 @@ export default function FooterBanner() {
               <div className="col-span-2 sm:col-span-3 md:col-span-2">
                 <img
                   src="/images/logo.png"
+            width={264} height={194}
                   alt="Saudi Visa Service"
                   className="mb-4 h-20 md:h-28 w-auto object-contain"
                 />
@@ -63,9 +64,9 @@ export default function FooterBanner() {
 
               {/* Column 2 */}
               <div>
-                <h4 className="mb-5 text-sm font-semibold uppercase tracking-widest text-white">
+                <h3 className="mb-5 text-sm font-semibold uppercase tracking-widest text-white">
                   Page
-                </h4>
+                </h3>
                 <ul className="space-y-3">
                   {[
                     { label: "Home", href: "/" },
@@ -89,9 +90,9 @@ export default function FooterBanner() {
 
               {/* Column 3 */}
               <div>
-                <h4 className="mb-5 text-sm font-semibold uppercase tracking-widest text-white">
+                <h3 className="mb-5 text-sm font-semibold uppercase tracking-widest text-white">
                   Quick Links
-                </h4>
+                </h3>
                 <ul className="space-y-3">
                   {[
                     { label: "Apply for Visa", href: "/booking" },
@@ -114,9 +115,9 @@ export default function FooterBanner() {
 
               {/* Column 4 */}
               <div>
-                <h4 className="mb-5 text-sm font-semibold uppercase tracking-widest text-white">
+                <h3 className="mb-5 text-sm font-semibold uppercase tracking-widest text-white">
                   Contact Info
-                </h4>
+                </h3>
 
                 <ul className="space-y-3 text-xs text-white/80">
                   <li>

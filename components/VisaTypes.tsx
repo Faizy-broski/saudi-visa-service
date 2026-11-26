@@ -5,6 +5,7 @@ import Link from "next/link";
 import { m, useReducedMotion } from 'framer-motion';
 import { FadeUp, ease } from '@/lib/motion';
 import { StaggerChildren, StaggerItem } from '@/lib/motion';
+import { optimizeImage } from '@/lib/images';
 
 interface VisaService {
   id: string;
@@ -53,8 +54,10 @@ function VisaCard({ svc, height }: { svc: VisaService; height: number }) {
       transition={{ duration: 0.35, ease }}
     >
       <img
-        src={img}
+        src={optimizeImage(img)}
         alt={svc.name}
+        width={800}
+        height={960}
         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />

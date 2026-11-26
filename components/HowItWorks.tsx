@@ -28,13 +28,13 @@ export default function HowItWorks() {
     >
       {/* Airplane watermark — hidden on mobile */}
       <div className="pointer-events-none absolute left-[-8%] top-[-10%] z-[1] hidden w-[55%] -rotate-[15deg] md:block">
-        <img src="/images/airplane-side2.svg" alt="" className="w-full" />
+        <img src="/images/airplane-side2.webp" width={866} height={657} alt="" className="w-full" />
       </div>
 
       {/* Calligraphy watermark */}
       <div className="pointer-events-none absolute bottom-0 right-[3%] top-0 z-[1] hidden w-1/2 md:block">
         <img
-          src="/images/caligraphy.svg"
+          src="/images/caligraphy.webp" width={597} height={838}
           alt=""
           className="h-full w-full object-cover"
         />
@@ -103,7 +103,7 @@ export default function HowItWorks() {
               </ul>
 
               <div className="pointer-events-none absolute bottom-0 right-0 z-10">
-                <img src="/images/caligraphy.svg" alt="" className="w-full" />
+                <img src="/images/caligraphy.webp" width={597} height={838} alt="" className="w-full" />
               </div>
             </div>
           </SlideIn>
@@ -141,9 +141,9 @@ export default function HowItWorks() {
 
                   {/* Content */}
                   <div className="pt-2">
-                    <h4 className="mb-2 text-xl font-bold text-white">
+                    <h3 className="mb-2 text-xl font-bold text-white">
                       {step.title}
-                    </h4>
+                    </h3>
 
                     <p className="text-sm leading-7 text-white/70">{step.desc}</p>
                   </div>

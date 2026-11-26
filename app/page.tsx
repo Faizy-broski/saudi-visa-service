@@ -10,8 +10,15 @@ import HowItWorks from "@/components/HowItWorks";
 import Testimonials from "@/components/Testimonials";
 import ContactForm from "@/components/ContactForm";
 import FooterBanner from "@/components/FooterBanner";
+import { pageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
+
+export const metadata = pageMetadata(
+  "Saudi Visa Service - Travel Made Easy",
+  "Professional support for Umrah and Tourist visa applications with document guidance, application assistance, and status tracking.",
+  "/",
+);
 
 const FALLBACK_SERVICES = [
   {
@@ -109,7 +116,7 @@ export default async function Home() {
       <div className="relative">
         <div className="pointer-events-none absolute right-0 top-0 z-0 hidden md:block">
           <img
-            src="/images/about-flags.svg"
+            src="/images/about-flags.webp" width={659} height={773}
             alt=""
             className="h-full w-full  object-cover"
           />

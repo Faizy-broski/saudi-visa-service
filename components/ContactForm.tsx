@@ -15,7 +15,7 @@ function WhatsAppIcon() {
 }
 
 const SIDEBAR_INFO = [
-  { icon: <Mail className="w-4 h-4" />, label: "Email", value: "info@saudivisaservice.co.uk", href: "mailto:info@saudivisaservice.co.uk" },
+  { icon: <Mail className="w-4 h-4" />, label: "Email", value: "info@saudivisaservices.co.uk", href: "mailto:info@saudivisaservices.co.uk" },
   { icon: <Phone className="w-4 h-4" />, label: "Phone", value: "020 3633 9033", href: "tel:+442036339033" },
   { icon: <MapPin className="w-4 h-4" />, label: "Visa Operations Center", value: "London, United Kingdom" },
   { icon: <Clock className="w-4 h-4" />, label: "Hours", value: "Open 24/7, 365 days a year" },

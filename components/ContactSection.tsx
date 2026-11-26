@@ -10,8 +10,8 @@ const VISA_INTERESTS = [
 const INFO_ITEMS = [
   {
     title: 'Email',
-    value: 'info@saudivisaservice.co.uk',
-    href: 'mailto:info@saudivisaservice.co.uk',
+    value: 'info@saudivisaservices.co.uk',
+    href: 'mailto:info@saudivisaservices.co.uk',
     iconBg: '#e0e7ff',
     iconColor: '#4f46e5',
     icon: (

@@ -8,9 +8,9 @@ export default function AnnouncementBar() {
     >
       <div className="max-w-6xl mx-auto px-4 md:px-0 flex justify-between items-center">
         <div className="flex gap-4 overflow-hidden">
-          <a href="mailto:info@saudivisaservice.co.uk" className="flex gap-2 items-center shrink-0 hover:underline">
+          <a href="mailto:info@saudivisaservices.co.uk" className="flex gap-2 items-center shrink-0 hover:underline">
             <Mail className="w-3 h-3 shrink-0" />
-            info@saudivisaservice.co.uk
+            info@saudivisaservices.co.uk
           </a>
           <span className="hidden sm:flex gap-2 items-center shrink-0">
             <MapPin className="w-3 h-3 shrink-0" />

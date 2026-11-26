@@ -129,7 +129,7 @@ export default function FooterBanner() {
                     <a href="tel:+442036339033" className="hover:text-white transition-colors">Phone: 020 3633 9033</a>
                   </li>
                   <li>
-                    <a href="mailto:info@saudivisaservice.co.uk" className="hover:text-white transition-colors">info@saudivisaservice.co.uk</a>
+                    <a href="mailto:info@saudivisaservices.co.uk" className="hover:text-white transition-colors">info@saudivisaservices.co.uk</a>
                   </li>
                 </ul>
               </div>

@@ -163,7 +163,7 @@ const FAQ_SECTIONS = [
       },
       {
         q: 'What should I do if I have a problem after approval?',
-        a: 'Contact our support team via the Contact page or email us at info@saudivisaservice.co.uk. Our team is available to help with any post-approval queries, airport issues, or documentation concerns.',
+        a: 'Contact our support team via the Contact page or email us at info@saudivisaservices.co.uk. Our team is available to help with any post-approval queries, airport issues, or documentation concerns.',
       },
     ],
   },

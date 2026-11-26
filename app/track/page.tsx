@@ -299,8 +299,8 @@ export default function TrackPage() {
             {/* Help text */}
             <p className="text-xs text-center" style={{ color: '#9ca3af' }}>
               Questions about your application? Contact us at{' '}
-              <a href="mailto:info@saudivisaservice.co.uk" style={{ color: '#3CA5D4' }}>
-                info@saudivisaservice.co.uk
+              <a href="mailto:info@saudivisaservices.co.uk" style={{ color: '#3CA5D4' }}>
+                info@saudivisaservices.co.uk
               </a>
             </p>
           </div>

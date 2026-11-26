@@ -128,11 +128,11 @@ function customerEmailHtml(d: BookingPayload, ref: string): string {
     <td style="padding:28px 40px 36px;text-align:center;">
       <div style="font-size:18px;font-weight:800;color:#0A385A;margin-bottom:10px;letter-spacing:-0.3px;">Saudi Visa Service</div>
       <div style="font-size:12px;color:#9ca3af;line-height:2;">
-        info@saudivisaservice.co.uk &nbsp;&#183;&nbsp; 020 3633 9033 &nbsp;&#183;&nbsp; WhatsApp: 07568 487777<br/>
+        info@saudivisaservices.co.uk &nbsp;&#183;&nbsp; 020 3633 9033 &nbsp;&#183;&nbsp; WhatsApp: 07568 487777<br/>
         Visa Operations Center &nbsp;&#183;&nbsp; London, United Kingdom
       </div>
       <div style="margin-top:16px;font-size:11px;color:#d1d5db;">&#169; 2026 Saudi Visa Service. All rights reserved.</div>
-      <div style="margin-top:8px;font-size:11px;color:#d1d5db;">This email was sent because you submitted an application at saudivisaservice.co.uk</div>
+      <div style="margin-top:8px;font-size:11px;color:#d1d5db;">This email was sent because you submitted an application at saudivisaservices.co.uk</div>
     </td>
   </tr>
 
